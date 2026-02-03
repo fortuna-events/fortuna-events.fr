@@ -16,6 +16,10 @@ svg.lucide {
 
 .hero {
   background-image: url(./background.jpg);
+
+  @supports (background-image: url(./background.webp)) {
+    background-image: url(./background.webp);
+  }
 }
 
 .text-title {
