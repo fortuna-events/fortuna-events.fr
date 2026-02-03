@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: dark --default;
+}
+
+.chicle-regular {
+  font-family: "Chicle", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+svg.lucide {
+  display: inline-block;
+  vertical-align: text-top;
+}
+
+.hero {
+  background-image: url(./background.jpg);
+}
+
+.text-title {
+  font-size: 10rem;
+  line-height: var(--tw-leading, var(--text-8xl--line-height));
+}
