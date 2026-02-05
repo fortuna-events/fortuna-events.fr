@@ -3,6 +3,11 @@
   themes: dark --default;
 }
 
+@theme {
+  --text-10xl: 8rem;
+  --text-12xl: 10rem;
+}
+
 .chicle-regular {
   font-family: "Chicle", serif;
   font-weight: 400;
@@ -20,9 +25,4 @@ svg.lucide {
   @supports (background-image: url(./background.webp)) {
     background-image: url(./background.webp);
   }
-}
-
-.text-title {
-  font-size: 10rem;
-  line-height: var(--tw-leading, var(--text-8xl--line-height));
 }
